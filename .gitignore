@@ -1,0 +1,57 @@
+# ── Secrets & environment variables ──────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env.local
+
+# Keep the example so others know what vars are needed
+!.env.example
+!backend/.env.example
+
+# ── Kubeconfig (contains cluster credentials) ─────────────────────────────────
+*.kubeconfig
+kubeconfig
+.kube/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Node / Next.js ────────────────────────────────────────────────────────────
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+*.tsbuildinfo
+.npm
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+# Don't ignore Dockerfiles or docker-compose.yml — those are safe to commit.
+# Ignore any local overrides you create for dev tweaks:
+docker-compose.override.yml
+
+# ── OS & editor noise ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
